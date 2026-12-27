@@ -1,0 +1,1 @@
+# mangaregal
